@@ -1,4 +1,12 @@
-#""""""Uztaisa kodu, kas būs salasāma arī pēc mēneša.""
+"""
+Uztaisa 
+kodu, kas 
+būs 
+salasāma 
+arī 
+pēc 
+mēneša
+"""
 speletaja_vards = "Anna"
 
 hp_punkti = 100
